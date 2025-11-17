@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DR. KENZA AZZOUZI</title>
+    <link rel="stylesheet" href="RDV.CSS">
+    <link rel="shortcut icon" href="favicon (1).ico" type="image/x-icon" />
+</head>
+<body>
+    <!-- header start-->
+<header>
+    <div id="navbar">
+        <img src="logo.png" alt="DR. KENZA AZZOUZI Logo">
+        <nav>
+            <ul>
+                <li><a href="cabinetACCUEIL.html">ACCUEIL</a></li>
+                <li><a href="cabinetdentaire.html">CABINET DENTAIRE</a></li>
+                <li><a href="soinetservice.html">SOINS ET SERVICES</a></li>
+                <li><a href="bloging.html">BLOG</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+                <li><a href="RDV.HTML" class="rdv">RENDEZ-VOUS</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+    <!-- header end-->
+    
+    <!--main bady start-->
+    <div id="imageContainer">
+        <div class="scrollingImage" style="background-image: url('reception1.jpg');" ></div>
+        <div class="scrollingImage" style="background-image: url('salle.jpg');"></div>
+        <div class="scrollingImage" style="background-image: url('couloire.jpg');"></div>
+        <div class="scrollingImage" style="background-image: url('bureau.jpg');"></div>
+        <div class="scrollingImage" style="background-image: url('bureau1.jpg');"></div>
+        
+      </div>
+      <p class="text">Sur notre site web DR.KENZA AZZOUZI,<br>
+            prendre rendez-vous est aussi simple 
+            que quelques clics, remplissez 
+            rapidement vos informations de contact, et c'est tout 
+            Nous avons simplifié le processus pour vous offrir un 
+            accès rapide et pratique à nos services. Faites le premier 
+            pas vers une meilleure santé en réservant votre rendez-vous dès
+            maintenant. Nous sommes impatients de vous accueillir.<br>
+            remplissez le formulaire dans le pied de page. 
+      </p>
+     
+
+<!--déroulement des images-->
+      <script>
+        let currentIndex = 0;
+        const imageContainer = document.getElementById('imageContainer');
+        const images = document.querySelectorAll('.scrollingImage');
+      
+        function scrollImages() {
+          currentIndex = (currentIndex + 1) % images.length;
+          const newPosition = -currentIndex * 100 + 'vw';
+          imageContainer.style.transform = 'translateX(' + newPosition + ')';
+        }
+        setInterval(scrollImages,4000); 
+      </script>
+
+      <!-- footer start-->
+<footer>
+    <section id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <img src="logo.png" alt="DR. KENZA AZZOUZI Logo">
+                    <div>
+                        <h3>ADRESSE</h3>
+                        <P><i class="fa-solid fa-location-dot"></i> 135, Coopérative Chabab 2éme Etage Deroua</P>
+                        <p><i class="fa-solid fa-phone"></i> Phone: 05 22 03 17 18</p>
+                        <p><i class="fa-regular fa-envelope"></i> dr.azzouzikenza@gmail.com</p>
+                    </div>
+                    <div>
+                        <h3>HORAIRES</h3>
+                        <P>09:00 am à 19:00 pm Du LUNDI au VENDREDI </P>
+                        <p>09:00 am à 15:00 pm Le SAMEDI</p>
+                    </div>
+                </div>
+                <form action="https://formspree.io/f/xblzjyol" method="POST">
+                    <input type="text" name="Name" id="Name" placeholder="Nom et Prénom" required>
+                    <input type="email" name="Email" id="Email" placeholder="Email" >
+                    <input type="tel" name="Phone" id="Phone" placeholder="Votre numéro de téléphone" required>
+                    <input type="date" name="Date" id="Date" placeholder="Date de reservation" required>
+                    <input type="text" name="Objet-consultation" id="Objet-consultation" placeholder="Votre objet de consultation">
+                    <textarea name="Message" id="Message" cols="30" rows="5" placeholder="Votre message"></textarea>
+                    <button type="submit" class="btn">Envoyer</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <!-- footer end-->
+      
+</body>
+</html>
